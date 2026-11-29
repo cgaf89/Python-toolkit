@@ -1,4 +1,4 @@
-#How to Run It
+How to Run It
 
 1. Install dependencies (one-time setup):
 bash
