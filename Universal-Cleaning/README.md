@@ -1,16 +1,16 @@
 How to Run It
 
-Install dependencies (one-time setup):
+#Install dependencies (one-time setup):
 bash
 pip install pandas numpy openpyxl
 
 Run directly from your terminal on any file:
 bash
 
-Automatically creates messy_sales_cleaned.csv
+#Automatically creates messy_sales_cleaned.csv
 python cleaner.py messy_sales.csv
 
-Or specify output path and missing-value rules
+#Or specify output path and missing-value rules
 python cleaner.py data.xlsx -o clean_data.csv --num-fill zero --cat-fill mode
 
 Or import it into another Python script / Jupyter Notebook:
